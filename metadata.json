@@ -1,0 +1,6 @@
+{
+  "name": "Folio",
+  "description": "A local-first Markdown note-taking and personal wiki workspace with hierarchical folders, tags, wiki linking, instant search, and clean exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
